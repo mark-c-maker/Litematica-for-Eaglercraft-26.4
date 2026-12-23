@@ -7,7 +7,7 @@ How to Use Eagler Litematica:
 3. Wait for the game to load, then go to the Home Screen.
 4. Open the Mods folder.
 5. Click Import Mod.
-6. Choose .zip or .lua file.
+6. Choose the .zip file found under "Releases" in the bar on the right side.
 7. Select the Eagler Litematica .zip file.
 8. Click Install and wait for it to finish.
 9. Launch your world.
