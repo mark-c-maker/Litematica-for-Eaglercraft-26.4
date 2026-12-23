@@ -11,7 +11,7 @@ How to Use Eagler Litematica:
 7. Select the Eagler Litematica .zip file.
 8. Click Install and wait for it to finish.
 9. Launch your world.
-10.Press M or type /litematica in chat.
+10. Press M or type /litematica in chat.
 
 # Eagler Litematica Informational Guild:
 
