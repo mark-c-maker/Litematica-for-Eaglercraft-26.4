@@ -1,7 +1,19 @@
-# Litematica-for-Eaglercraft-26.4
+# Litematica-for-Eaglercraft-26.4 Simple Start Guild:
 Eaglercraft Litematica is a full-featured schematic building mod featuring 3D holograms, Easy Place assistance, block verification, mistake detection, layer controls, schematic editing, world copying, detailed block information, and creative building tools. Includes extensive customization and an intuitive GUI.
 
-# Eagler Litematica
+How to Use Eagler Litematica:
+1. Go to eaglercraft.com/play.
+2. Select 26.4 – The Deep Freeze.
+3. Wait for the game to load, then go to the Home Screen.
+4. Open the Mods folder.
+5. Click Import Mod.
+6. Choose .zip or .lua file.
+7. Select the Eagler Litematica .zip file.
+8. Click Install and wait for it to finish.
+9. Launch your world.
+10.Press M or type /litematica in chat.
+
+# Eagler Litematica Informational Guild:
 
 Build from schematics in Eaglercraft 26.4. Open a `.litematic`, `.schem`, `.schematic` or
 `.nbt` file and a see-through copy of the build (the hologram) appears in your world. Place
@@ -10,11 +22,10 @@ way and blocks that shouldn't be there get a coloured box.
 
 It runs on Eaglercraft's own mod system (Zeus). No Forge, no Fabric, nothing else to install.
 
-![A half-built house with the rest of it shown as a hologram](screenshots/05-building.webp)
 
-- **New to it?** Read the [Beginner's Guide](BEGINNERS_GUIDE.md). Ten minutes, start to first build.
+- **New to it?** Read the Beginner's Guide. Ten minutes, start to first build.
 - **Looking for a setting, or want to know how something works?** The
-  [Advanced Guide](ADVANCED_GUIDE.md) covers every screen and option.
+  Advanced Guide covers every screen and option.
 
 ## What it does
 
@@ -58,7 +69,7 @@ schematics carry over.
 4. Start placing blocks inside it. Placed blocks vanish from the hologram.
 5. **Blocks you need** shows what to gather. **Find mistakes** shows what's wrong.
 
-The [Beginner's Guide](BEGINNERS_GUIDE.md) goes through this with pictures.
+The Beginner's Guide goes through this with pictures.
 
 ## Where to find things
 
